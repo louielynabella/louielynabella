@@ -72,16 +72,6 @@
 > *"Every pixel has a purpose. Every interaction tells a story."*
 
 ---
-
-### Creativity First
-
-> *“Every pixel has a purpose. Every interaction tells a story.”*
-
-Creating digital experiences that balance aesthetics and functionality.
-
-</div>
-
----
  
 <div align="center">
  𔓘 Tech Stack: 𔓘

@@ -24,23 +24,6 @@
 </tr>
 </table>
 
-<br>
-
-<div align="center">
-
-## 𔓘 Passions & Interests
-
-| Passions | Interests |
-|----------|-----------|
-| Meaningful User Experiences | Web Development |
-| Beautiful Interfaces | Software Development |
-| Responsive Applications | Data Visualization |
-| Creative Problem Solving | User-Centered Design |
-| Digital Innovation | Digital Creativity |
-
-</div>
-
-<br>
 
 ## 𔓘 Connect With Me 𔓘
 

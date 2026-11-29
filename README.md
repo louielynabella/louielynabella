@@ -1,7 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0E1C,50:800020,100:B03A48&height=120&section=header" /> <div align="center"> <img width="400" height="224" alt="너의 모습이 가짜라도 좋아" src="https://github.com/user-attachments/assets/feb233bf-2b4d-42b6-bf66-d03030edfe9b" />
-❀ Louielyn Abella ❀
-
-Computer Engineering Student · UI/UX Designer · Front-End Developer
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0E1C,50:800020,100:B03A48&height=120&section=header" /> <div align="center"> <img width="400" height="224" alt="너의 모습이 가짜라도 좋아" src="https://github.com/user-attachments/assets/feb233bf-2b4d-42b6-bf66-d03030edfe9b" /> <h1>❀ Louielyn Abella ❀</h1> <p><b>Computer Engineering Student · UI/UX Designer · Front-End Developer</b></p> </div> <div align="center">
 
 <a href="mailto:louielynabella@gmail.com"><img src="https://img.shields.io/badge/Email-louielynabella%40gmail.com-800020?style=flat-square&logo=gmail&logoColor=white" /></a> <a href="https://www.facebook.com/louielyn.abella"><img src="https://img.shields.io/badge/Facebook-louielyn.abella-800020?style=flat-square&logo=facebook&logoColor=white" /></a> <a href="https://www.instagram.com/hua_yinnn"><img src="https://img.shields.io/badge/Instagram-hua__yinnn-800020?style=flat-square&logo=instagram&logoColor=white" /></a>
 
@@ -14,7 +11,7 @@ I'm a Computer Engineering student who works where design and development meet. 
 
 Studying Computer Engineering
 Focused on UI/UX design, prototyping and design systems(?)
-Building web apps, dashboards and SaaS projects
+Building web apps, dashboards and SaaS projects(?)
 Reach me at louielynabella@gmail.com
 <div align="center"><sub>✿ ─────── ❀ ─────── ✿</sub></div>
 ❀ Tech Stack

@@ -1,106 +1,44 @@
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0E1C,50:800020,100:B03A48&height=120&section=header" /> <div align="center"> <img width="400" height="224" alt="너의 모습이 가짜라도 좋아" src="https://github.com/user-attachments/assets/feb233bf-2b4d-42b6-bf66-d03030edfe9b" />
+❀ Louielyn Abella ❀
 
-###  𔓘 ʟᴏᴜɪᴇʟʏɴ ᴀʙᴇʟʟᴀ 𔓘 
+Computer Engineering Student · UI/UX Designer · Front-End Developer
 
-<div align="center">
+<a href="mailto:louielynabella@gmail.com"><img src="https://img.shields.io/badge/Email-louielynabella%40gmail.com-800020?style=flat-square&logo=gmail&logoColor=white" /></a> <a href="https://www.facebook.com/louielyn.abella"><img src="https://img.shields.io/badge/Facebook-louielyn.abella-800020?style=flat-square&logo=facebook&logoColor=white" /></a> <a href="https://www.instagram.com/hua_yinnn"><img src="https://img.shields.io/badge/Instagram-hua__yinnn-800020?style=flat-square&logo=instagram&logoColor=white" /></a>
 
-<img width="400" height="224" alt="너의 모습이 가짜라도 좋아" src="https://github.com/user-attachments/assets/feb233bf-2b4d-42b6-bf66-d03030edfe9b" />
-
-
-
-<br>
-
-### Computer Engineering Student • UI/UX Designer • Front-End Developer
-
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=24&duration=3000&pause=1000&color=E11D48&center=true&vCenter=true&width=700&lines=Designing+Beautiful+Experiences.;Building+Creative+Solutions.;Turning+Ideas+Into+Reality.;Where+Engineering+Meets+Creativity." />
+<sub>✿ ─────── ❀ ─────── ✿</sub>
 
 </div>
+❀ About Me
 
----
-<div align="center">
+I'm a Computer Engineering student who works where design and development meet. I design user interfaces in Figma and build them as responsive, accessible front ends with React and Next.js.
 
-## 𔓘 About Me 𔓘
-</td>
-</tr>
-</table>
+Studying Computer Engineering
+Focused on UI/UX design, prototyping and design systems(?)
+Building web apps, dashboards and SaaS projects
+Reach me at louielynabella@gmail.com
+<div align="center"><sub>✿ ─────── ❀ ─────── ✿</sub></div>
+❀ Tech Stack
 
-
-## 𔓘 Connect With Me 𔓘
-
-<div align="center">
-
-<a href="https://www.facebook.com/louielyn.abella">
-  <img src="https://skillicons.dev/icons?i=facebook" height="60"/>
-</a>
-
-<a href="https://www.instagram.com/hua_yinnn">
-  <img src="https://skillicons.dev/icons?i=instagram" height="60"/>
-</a>
-
-<a href="mailto:louielynabella@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" height="60"/>
-</a>
-
-</div>
-
-## 𔓘 What I Love Creating
-
-| Design | Development |
-|---------|------------|
-| UI/UX Design | Responsive Websites |
-| Wireframing | Interactive Applications |
-| Prototyping | SaaS Projects |
-| Design Systems | Dashboard Systems |
-
-> *"Every pixel has a purpose. Every interaction tells a story."*
-
----
- 
-<div align="center">
- 𔓘 Tech Stack: 𔓘
-
-<div align="center">
-
-### Programming
+Languages
 
 <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js" />
 
-<br><br>
-
-### Frontend & Design
+Frontend & Design
 
 <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,figma" />
 
-<br><br>
-
-### Backend & Database
+Backend & Database
 
 <img src="https://skillicons.dev/icons?i=nodejs,supabase,dotnet" />
 
-<br><br>
-
-### Tools & Creative
+Tools
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
-<br><br>
+Creative
 
-<img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=AdobePhotoshop&logoColor=white" />
-<img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=AdobeIllustrator&logoColor=white" />
-<img src="https://img.shields.io/badge/Adobe%20After%20Effects-9999FF?style=for-the-badge&logo=AdobeAfterEffects&logoColor=white" />
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=Canva&logoColor=white" />
-<img src="https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B" />
+<img src="https://img.shields.io/badge/Photoshop-6D071A?style=flat-square&logo=adobephotoshop&logoColor=white" /> <img src="https://img.shields.io/badge/Illustrator-6D071A?style=flat-square&logo=adobeillustrator&logoColor=white" /> <img src="https://img.shields.io/badge/After%20Effects-6D071A?style=flat-square&logo=adobeaftereffects&logoColor=white" /> <img src="https://img.shields.io/badge/Canva-6D071A?style=flat-square&logo=canva&logoColor=white" /> <img src="https://img.shields.io/badge/Krita-6D071A?style=flat-square&logo=krita&logoColor=white" /> <div align="center"><sub>✿ ─────── ❀ ─────── ✿</sub></div> <div align="center"> <br>
 
-</div>
+thank you for stopping by ❀<br> <sub>may your code compile and your roses never wilt, see you soon ✿</sub>
 
----
-
-
-<div align="center">
-
- 𔓘 Thanks for visiting my profile 𔓘
-
-*"Like roses blooming in silence, great ideas grow through passion and dedication."*
-
-
-</div>
+</div> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:B03A48,50:800020,100:4A0E1C&height=120&section=footer" />
